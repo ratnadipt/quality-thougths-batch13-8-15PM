@@ -1,0 +1,29 @@
+29Dec26
+Good Evening!!!
+1. Revise Data types
+2. Data Structure
+	a. List
+	b. tuple
+
+=========================================================
+1. Revised Data types:
+- Identify the type of data.
+Example:
+Bug_ID: 1112 => int
+Title: "Issue in some." => str
+Priority: 1-5 | "medium" , "High" => int or str
+Status: "PASS" or "FAIL" => str
+
+Q. How can we analyse the type of data?
+-> python has in-built function 'type()'
+eg: 
+	type(10)  ---> int
+	type(34.5) ---> float
+	type(temp) ---> str
+
+=============================================
+2. Data Structure:
+- how to store and retrieve data (management)
+-> Is a way of organizing and storing multiple or group of values so that we can access and manage them efficiently and easily.
+
+
