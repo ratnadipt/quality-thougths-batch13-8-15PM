@@ -1,0 +1,98 @@
+28Dec2026
+Good Evening!
+1. What is python
+2. Setup for python coding
+3. Variables
+4. Data types
+5. Operators
+6. Practice
+7. Challenges.
+=============================================================
+1. What is Python?
+- General purpose scripting language.
+- We can build/develop web app, api, ML, Robotics, Etc.
+- Interpreted language: 
+Dev -> code -> file.py [english] => translate --> Interpreter  -> covert
+one line at a time and then execute code.
+
+we have 100 lines of code.
+1 line -> convert -> executed
+2 line -> convert -> executed.
+.
+.
+.
+
+===================================================
+2. Setup python
+1. download and install python interpreter. v 3.x
+2. IDE: Visual Studio Code [VSCode].
+3. Extension: Jupiter 
+
+=======================================================
+3. Python - Variable
+-> Named container use to store value/data.
+-> Varry + Able : Ability to vary.
+-> The data change at any time during program execution.
+-> Value in a variable is temporary.
+Syntax:
+	variableName = value
+	eg.
+		empName = "Ratnadip"
+==> Magical language
+	temp = "Delhi" <- str
+	.....
+	temp = 20 <- int
+	temp = 34.5345 <- float
+====> Variables data type is depends on the value it point.
+
+4. Python - Data Types
+- Specify the type of data
+- Support: Numeric, String, List, Boolean, Tuple, Dict, Set....
+---> Numeric:
+	|- Number without Decimal Point : integer : int
+		eg: 10, 2026, 349347
+	|- Number with decimal point : float : float
+		eg: 3.324, 535.6254, 43.63638
+---> String: Sequence of character (alphabets, digits, symbols)
+	|- Single Qoute: 'Ratnadip', 'Delhi', 'we are learning python',
+	|- Double Qoute: "Ratnadip", "Delhi", ....
+	eg: temp = Ratnadip ==> ERROR
+
+=======
+a = 10
+b = 20
+c = a // copy
+==============================================
+name = "John Doe" -> str: name is a string type of variable.
+===============================================
+How to display output in Python?
+- in-built function/methods
+- print() is used
+Syntax:
+	print("message")
+	print(20)
+	print(temp)
+	print(name)
+	print("msg" , variable)
+	eg. print("Employee Name: ", name)
+	o/p : Employee Name: John Doe
+	print("Employee Name: ")
+	print(name)
+Run Command : python filename.py (enter)
+
+task: Create variables and store test case, expected result, actual and display.
+sample data: "TC_LOGIN_001", "Login Successful" , "Login Failed"
+
+========================
+Operator -> perform operation
+Arithmetic : + , - , *, /
+left + right : req two operands : Binary Operator
+eg. result = 10 + 20
+	sum = 43537 * 433
+print("Addition : ", result)
+print("Multiplication: ", sum)
+ 
+
+
+
+
